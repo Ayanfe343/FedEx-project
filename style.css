@@ -1,0 +1,531 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+html,*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+    border: 0;
+    font-family: "Montserrat", sans-serif;
+    font-style: normal;
+}
+body{
+    background-color: white;
+    background-position: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 0;
+    margin-top: 0;
+}
+.container-1{
+    background-image: url(./assets/grocery\ store.jpg);
+    background-position: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 0;
+    min-height: 70vh;
+
+}
+.nav{
+    background-color: rgb(87, 24, 146);
+    height: 7vh;
+    background-repeat: cover;
+    background-repeat: no-repeat;
+    background-position: fixed;
+    padding-bottom: 13px;
+}
+ul{
+    list-style: none;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 40px;
+    color: white;
+    align-items: center;
+    padding-top: 15px;
+}
+.welcome{
+    color: white;
+    font-size: 40px;
+    font-weight: 70px;
+    margin-top: 50px;
+    margin-bottom: 40px;
+    margin-left: 37vw;
+}
+.FedEx{
+    font-size: 30px;
+    font-weight: 70px;
+}
+.orange{
+    color:  rgb(255, 83, 20);
+}
+.right-edge{
+    padding-left: 30vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.three-square{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 5vw;
+    margin-bottom: 20px;
+    
+}
+.rate{
+    background-color: white;
+    width: 13vw;
+    height: 18vh;
+    color: solid black;
+    font-size: 14px;
+    text-align: center;
+    font-weight: 700;
+}
+.track-1{
+    background-color: rgb(87, 24, 146);
+    width: 13vw;
+    min-height: 21vh;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+}
+
+.ship{
+    background-color: white;
+    width: 13vw;
+    height: 18vh;
+    color: solid black;
+    font-size: 14px;
+    text-align: center;
+    font-weight: 700;
+}
+p{
+    padding-top: 30px;
+    padding-left: 30px;
+    font-size: 22px;
+}
+
+.input{
+    padding-top: 20px;
+    padding: 20px;
+    margin-right: 40px;
+}
+.inputt{
+    width: 37vw;
+    height: 40px;
+    margin-left: 27vw;
+    border: 1px solid grey;
+}
+
+.track{
+    width: 10vw;
+    height: 40px;
+    background-color: rgb(255, 83, 20);
+    color: white;
+    border: 1px solid grey;
+}
+
+input{
+    padding-left: 15px;
+    margin-bottom: 20px;
+}
+.tag{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-right: 15vw;
+    margin-top: 0;
+    
+}
+.tag-para{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(87, 24, 146);
+    padding-left: 28vw;
+    padding-top: 4px;
+    padding-bottom: 10px;
+    width: 37vw;
+}
+.tag-paragraph1{
+  align-items: center;
+  margin-bottom: 15px;
+  margin-right: 20px;
+}
+.tag-paragraph{
+    color: white;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.tag-paragraph-2{
+    color: white;
+    font-size: 16px;
+    
+}
+.fa-tag{
+    font-size: 70px;
+    color: white;
+}
+
+.open-account{
+    padding: 10px;
+    background-color: transparent;
+    border-radius: 20px;
+    color: rgb(87, 24, 146);
+    border: 2px solid rgb(87, 24, 146);
+    height: 48px;
+    width: 200px;
+    font-weight: bolder;
+}
+.general{
+    padding-left: 9vw;
+    padding-right: 10vw;
+}
+.notice{
+    border: 2px solid rgb(228, 95, 47);
+    background-color: rgb(255, 236, 236);
+    margin-left: 5vw;
+    width: 80vw;
+    height: 50vh;
+    margin-top: 5vh;
+    font-size: 8px;
+    padding-left: 10px;
+    margin-right: 10vw;
+}
+.fa-triangle-exclamation{
+    font-size: 30px;
+    color: rgb(228, 95, 47);
+    margin-top: 10px;
+}
+.p1{
+    padding-top: 5px;
+}
+.tip{
+    font-size: 16px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    text-decoration: none;
+}
+.approval{
+    padding-left: 35vw;
+    font-size: 30px;
+    font-weight: normal;
+    color:rgb(87, 24, 146);
+    padding-bottom: 20px;
+    margin-top: 25px;
+}
+.navigation{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6vw;
+    font-size: 60px;
+    padding-top: 30px;
+    color: rgb(10, 32, 10) gradient;
+}
+.FAQS{
+   align-items: center; 
+   justify-content: center ;
+}
+.question{
+   color: #007ab7;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointerp;
+}
+.question:hover{
+text-decoration: underline;
+}
+.fa-circle-question{
+    margin-left: 20px;
+    color: rgba(128, 0, 100, 0.877);
+}
+
+.fa-location-dot{
+    margin-left: 63px;
+    color: rgba(128, 0, 100, 0.877);
+}
+.where{
+    color: #007ab7;
+    font-size: 14px;
+    font-weight: bold;
+}
+.where:hover{
+    text-decoration: underline;
+}
+.fa-dollar-sign{
+    margin-left: 60px;
+    color: rgba(128, 0, 100, 0.877);
+}
+.fuel{
+   color: #007ab7;
+    font-size: 14px;
+    font-weight: bold;
+}
+.fuel:hover{
+    text-decoration: underline;
+}
+.fa-truck-pickup{
+    margin-left: 65px;
+    color: rgba(128, 0, 100, 0.877);
+}
+.pick-up{
+    color: #007ab7;
+    font-size: 14px;
+    font-weight: bold;
+}
+.pick-up:hover{
+    text-decoration: underline; 
+}
+.dollarization-paragraph{
+   color: #007ab7;
+    font-size: 14px;
+}
+.dollarization{
+    margin-left: 32vw;
+    color: rgb(51, 8, 92);
+    padding-top: 50px;
+    font-size: 22px;
+    font-weight: bolder;
+    margin-bottom: 0;
+}
+a{
+    color: black;
+}
+.effective-paragraph{
+    padding-left: 70px;
+    margin-bottom: 40px;
+    font-size: smaller;
+    margin-left: 180px;
+    font-size: 16px;
+    font-weight: 200px;
+    color:  rgba(128, 0, 100, 0.877);
+}
+.start-shopping{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+.agility{
+    height: 42vh;
+    width: 30vw;
+}
+.leverage{
+    background-color: #FAFAFA;
+    width: 38vw;
+    height: 42vh;
+}
+.leverage p{
+    font-size: 16px;
+    margin-top: 20px;
+    margin-left: 15px;
+}
+
+button{
+    height: 8vh;
+    width: 15vw;
+    border-radius: 25px;
+    border: 2px solid #007ab7;
+    margin-top: 40px;
+    margin-left: 45px;
+    color: #007ab7;
+    font-weight: bold;
+}
+.keyboard-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.recognize{
+    background-color: #FAFAFA;
+    width: 38vw;
+    height: 42vh;
+    margin-left: 30px;
+}
+.recognize p{
+    margin-top: 20px;
+    color: #333333;
+}
+.prevent-fraud{
+    font-size: 24px;
+    margin-left: 20px;
+}
+.keyboard-box{
+    margin-top: 40px;
+    margin-right: 20px;
+}
+.warning-mail{
+    margin-top: 20px;
+    padding: 0;
+    font-size: 16px;
+    margin-left: 50px;
+}
+
+.recognize-button{
+    padding: 15px;
+    border-radius: 30px;
+    margin-top: 20px;
+    border: 2px solid #007ab7;
+   height: 10vh;
+   width: 12vw;
+}
+.keyboard-image{
+    height: 42vh;
+    width: 30vw;
+    margin-left: 15px;
+}
+.your-business-resources{
+  margin-left: 32vw;
+  font-size: 40px;
+  margin-top: 15px;
+  margin-bottom: 30px;
+  color: #333333;
+}
+.business-resources{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-left: 300px;
+    margin-right: 250px;
+    color: #333333;
+}
+.customm{
+    height: 30vh;
+    width: 22vw;
+    margin-right: 30px;
+}
+.solution{
+    color:  #007ab7;
+}
+.solution:hover{
+    text-decoration: underline;
+}
+.expresss{
+    height: 30vh;
+    width: 22vw;
+    margin-right: 30px;
+}
+.learn-moree{
+    color:  #007ab7;
+}
+.learn-moree:hover{
+    text-decoration: underline;
+}
+.vieww{
+    height: 30vh;
+    width: 22vw;
+}
+.view-emissions{
+    color:  #007ab7;
+}
+.view-emissions:hover{
+    text-decoration: underline;
+}
+.made-easier{
+    margin-bottom: 8px;
+    font-size: 24px;
+}
+.made{
+    font-size: 16px;
+}
+.solution{
+    font-size: 16px;
+    font-weight: bold;
+}
+.solution:hover{
+    text-decoration: underline;
+}
+.priority{
+    margin-bottom: 8px;
+    font-size: 24px;
+}
+.more-delivery{
+    font-size: 16px;
+}
+.learn-moree{
+    font-size: 16px;
+    font-weight: bold;
+}
+.learn-moree:hover{
+    text-decoration: underline;
+}
+.emission{
+    margin-bottom: 8px;
+    font-size: 24px;
+}
+.login{
+    font-size: 16px;
+}
+.view-emissions{
+    font-size: 16px;
+    font-weight: bold;
+}
+.view-emissions:hover{
+    text-decoration: underline;
+}
+.news{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FAFAFA;
+    margin-right: 150px;
+    margin-bottom: 50px;
+    margin-left: 180px;
+    height: 430px;
+    margin-top: 50px;
+}
+.plane{
+    height: 40vh;
+    width: 30vw;
+    margin-bottom: 175px;
+    margin-right: 95px; 
+}
+.Nigeria-News{
+    margin-bottom: 30px;
+    color:#007ab7  ;
+    margin-right: 20px;
+}
+.nigeria-news{
+    font-size: 24px;
+    color: black; 
+}
+.link{
+    font-weight: bold;
+}
+.link:hover{
+    color: #007ab7;
+}
+.demand{
+    font-size: 14px;
+    color: black;
+}
+.delay{
+    font-weight: bold;
+}
+.delay:hover{
+    text-decoration: underline;
+}
+.clearance{
+    font-size: 16px;
+    line-height: 20px;   
+}
+.surchasee{
+    font-size: 16px;
+}
+.updatee{
+    font-size: 16px;
+}
+.news-button{
+    padding: 4px 4px;
+    width: 160px;
+}
